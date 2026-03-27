@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brindha's Portfolio</title>
+    </head>
+
+
+<body>
+         <video autoplay loop muted playsinline class="background-clip">
+        <source src="Deep_Fog_4K_Motion_Background_Loop.mp4" type="video/mp4">
+        </video>
+        <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT ME</a></li>
+        <li><a href="certifications.html">CERTIFICATIONS</a></li>
+        <li><a href="Projects.html">PROJECTS</a></li>
+    </ul>
+
+    <h2 class="anim">EDUCATION</h2>
+    <div class="anim">
+        <div class="innerbox1">
+            <h4>BE CSE - Internet of Things</h4>
+            <h4>Paavai Engineering College</h4>
+            <h4>CGPA: 7.28</h4>
+        </div>
+    </div>
+       
+    </div>
+
+    <div class="anim">
+        <div class="innerbox2">
+            <h4>XII (2021-2022)</h4>
+            <h4>Tagore Matric Higher Secondary School</h4>
+            <h4>Completed with 66.6%</h4>
+        </div>
+    </div>
+
+    <div class="anim">
+        <div class="innerbox3">
+            <h4>X (2020-2021)</h4>
+            <h4>Tagore Matric Higher Secondary School</h4>
+            <h4>Completed with 78.6%</h4>
+        </div>
+    </div>
+
+    <h2>SKILLS</h2>
+    <div class="anim">
+    <div class="innerbox4">
+        <h4>HTML</h4>
+        <h4>CSS</h4>
+        <h4>Javascript</h4>
+        <h4>Linux(ubuntu)</h4>
+        <h4>GitHub</h4>
+        </div>
+    </div>
+
+    <h2>CORE CONCEPTS</h2>
+    <div class="anim">
+    <div class="innerbox5">
+        <h4>Sensors</h4>
+        <h3>Networks</h4>
+        <h4>Arduino IDE</h4>
+        <h4>Embedded Systems</h4>
+        </div>
+
+
+
+    <h2> LEARNING</h2>
+    <div class="anim">
+    <div class="innerbox6">
+        <h4>CI/CD</h4>
+        <h4>DOCKER</h4>
+        <h4>TERAFORM</h4>
+        <h4>NETWORKING</h4>
+        </div>
+    </div>
+    </div>
+      
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f9fc;
+        }
+
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: black;
+            border-radius: 10px;
+        }
+        li {
+            float: left;
+        }
+        li a {
+            display: block;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            color: aliceblue;
+        }
+        li a:hover {
+            color: #2DA5CC;
+        }
+
+        /* Headings */
+        h2 {
+            text-align: center;
+            margin: 30px 0 15px;
+            color:#B2D8CE;
+        }
+
+        .innerbox1, .innerbox2, .innerbox3, .innerbox4, .innerbox5,.innerbox6 {
+            border: 3px solid#3B38A0;
+            max-width: 600px;
+            margin: 15px auto;
+            padding: 15px;
+            background-color: #B2B0E8;
+            border-radius: 10px;
+            color: #FFE8DB;
+            text-align: center;
+        }
+        .innerbox1 h4, .innerbox2 h4, .innerbox3 h4 {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+
+        .Box4 h3, .Box5 h3 {
+            margin: 10px 0;
+        }
+        .anim{
+            opacity: 0;
+            transform: translateY(30px);
+            animation: moveup 0.5s linear forwards;
+        }
+        @keyframes moveup{
+            100%{
+                opacity: 1;
+                transform: translateY(0px);
+            }
+        }
+        .background-clip{
+            position:fixed;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+         }
+    </style>
+    </body>
+</html>

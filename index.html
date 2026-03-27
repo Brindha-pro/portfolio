@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brindha's portfolio...</title>
+</head>
+<body>
+    <video autoplay loop muted plays.inline class="background-clip">
+        <source src="Deep_Fog_4K_Motion_Background_Loop.mp4" type="video/mp4">
+        </video>
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT ME</a></li>
+        <li><a href="certifications.html">CERTIFICATIONS</a></li>
+        <li><a href="Projects.html">PROJECTS</a></li>
+    </ul>
+    
+
+    <div class="container">
+        <div class="photo">
+            <img src="Brindha.jpg" alt="Brindha's photo" class="anim">
+        </div>
+         <div class="content">
+            <h2 class="anim">Hi Guys... Welcome to my portfolio! Thank you for visiting 🌸</h2>
+            <p class="anim"></p>
+            <p>
+                I’m Brindha, a CSE–Internet of Things Engineer with a strong interest in IoT, Embedded C, Java, 
+                and UI/UX design. I enjoy creating projects that combine hardware and software to deliver smart, 
+                practical, and user-friendly solutions. Through internships and certifications, I’ve gained hands-on 
+                experience in embedded systems, web development, and design, which help me grow as both a learner and a creator. 
+                I’m always eager to explore new technologies and bring innovative ideas to life.
+            </p>
+            <b>
+            <a href=""><button>Download CV</button></a>
+        </div>
+    </div>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background:none;
+        }
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: black;
+            border-radius: 10px;
+        }
+        li {
+            float: left;
+        }
+        li a {
+            display: block;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            color: aliceblue;
+        }
+        li a:hover {
+            color: #2DA5CC;
+        }
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+        .photo img {
+            border: 2px ;
+            border-radius:500%;
+            max-width: 300px;
+            height: auto;
+            margin: 15px;
+        }
+        .content {
+            flex: 1;
+            text-align: center;
+        }
+        h2 {
+            color:#B2D8CE;
+            font-weight: bold;
+            padding: 20px;
+        }
+        p {
+            text-align: justify;
+            max-width: 600px;
+            margin: auto;
+            color:#B8CFCE;
+            line-height: 1.6;
+        }
+        .anim{
+            opacity: 0;
+            transform: translateY(30px);
+            animation: moveup 0.5s linear forwards;
+        }
+        @keyframes moveup{
+            100%{
+                opacity: 1;
+                transform: translateY(0px);
+            }
+        }
+        .background-clip{
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            background-color: rgb(155, 124, 184);
+         }
+         .a,button{
+            align-self: center;
+            padding: 16px 35px;
+            text-decoration: none;
+            border:black;
+            border-radius: 35px;
+            background-color:#1291cc;
+            padding-top: 15px;
+            
+
+            
+         }
+
+    </style>
+</body>
+
+</html>
